@@ -21,7 +21,7 @@ class BirthdayChatApiTests(unittest.TestCase):
 
     def setUp(self):
         self.valid_messages = [
-            {"role": "assistant", "content": "Hi Malu! Happy birthday!"},
+            {"role": "assistant", "content": "Hi Aami! Happy birthday!"},
             {"role": "user", "content": "Who made this website?"},
             {"role": "assistant", "content": "Bharath made it for your birthday."},
             {"role": "user", "content": "What did you say it was for?"},

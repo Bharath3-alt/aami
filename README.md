@@ -1,11 +1,11 @@
-# Malu Birthday Website
+# Aami Birthday Website
 
-A romantic five-page birthday website created for Malu with a warm red-and-pink theme, floating hearts, a Stitch-inspired blue alien character, childhood memories, recent photos, and a final birthday surprise.
+A romantic five-page birthday website created for Aami with a warm red-and-pink theme, floating hearts, a Stitch-inspired blue alien character, childhood memories, recent photos, and a final birthday surprise.
 
 ## Project structure
 
 ```text
-malu-birthday-website/
+aami-birthday-website/
 ├── index.html
 ├── childhood.html
 ├── now.html
@@ -33,7 +33,7 @@ malu-birthday-website/
 
 ## Birthday AI chat
 
-The final homepage section uses a FastAPI backend and the OpenAI Python SDK configured for Groq's OpenAI-compatible Chat Completions API. The browser sends the current conversation to `/api/chat`; the backend adds the assistant instructions and reads `GROQ_API_KEY` from its server environment. The API key is never included in the website or returned to the browser. The chat is not trained specifically on Malu and does not invent personal memories.
+The final homepage section uses a FastAPI backend and the OpenAI Python SDK configured for Groq's OpenAI-compatible Chat Completions API. The browser sends the current conversation to `/api/chat`; the backend adds the assistant instructions and reads `GROQ_API_KEY` from its server environment. The API key is never included in the website or returned to the browser. The chat is not trained specifically on Aami and does not invent personal memories.
 
 The site remains hosted on GitHub Pages, which cannot run the private API key securely. Deploy the backend separately (the included `render.yaml` is a Render Blueprint), then set its public URL in `js/chat-config.js`.
 
@@ -118,7 +118,7 @@ Update the paragraph in `us.html`:
 
 ```html
 <p>
-  Malu, every memory with you holds a special place in my heart...
+  Aami, every memory with you holds a special place in my heart...
 </p>
 ```
 
@@ -128,7 +128,7 @@ Update the text inside the letter card in `birthday.html`.
 ```html
 <article id="birthday-letter" class="letter-card hidden">
   <p>
-    Happy Birthday, Malu! ❤️🌹
+    Happy Birthday, Aami! ❤️🌹
     ...
   </p>
 </article>
@@ -174,5 +174,5 @@ This will let you preview the site locally before publishing.
 ## Important notes
 
 - The current media files are placeholders so the site works immediately without broken paths.
-- Replace the placeholder artwork with Malu's real photos and your own memories whenever you are ready.
+- Replace the placeholder artwork with Aami's real photos and your own memories whenever you are ready.
 - All pages are designed to work on mobile, tablet, and desktop layouts.
