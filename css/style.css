@@ -2259,3 +2259,672 @@ body.transitioning::before {
     font-size: 16px;
   }
 }
+
+/* Black-and-white vintage scrapbook theme */
+:root {
+  --bg-deep: #090909;
+  --bg-solid: #111111;
+  --burgundy: #1a1a1a;
+  --burgundy-strong: #050505;
+  --rose: #e5e5e5;
+  --rose-soft: #d4d4d4;
+  --rose-ice: #f7f7f5;
+  --blush: #dedede;
+  --cream: #f2f0e8;
+  --ivory: #fffefa;
+  --ink: #f7f7f5;
+  --text-soft: rgba(247, 247, 245, 0.72);
+  --card: rgba(20, 20, 20, 0.84);
+  --card-strong: rgba(28, 28, 28, 0.92);
+  --line: rgba(255, 255, 255, 0.16);
+  --shadow: rgba(0, 0, 0, 0.5);
+}
+
+body,
+.page-shell,
+.birthday-shell {
+  background:
+    radial-gradient(circle at 18% 12%, rgba(255, 255, 255, 0.035) 0 1px, transparent 1.5px),
+    radial-gradient(circle at 78% 58%, rgba(255, 255, 255, 0.025) 0 1px, transparent 1.5px),
+    linear-gradient(145deg, #090909 0%, #151515 48%, #0b0b0b 100%) !important;
+  background-size: 17px 17px, 21px 21px, auto !important;
+  color: var(--ink);
+}
+
+.topbar,
+.nav {
+  background: rgba(8, 8, 8, 0.82) !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+.topbar {
+  backdrop-filter: blur(18px);
+}
+
+.brand,
+.nav a,
+.nav a:hover,
+.nav a:focus-visible,
+.eyebrow,
+.hero-subtitle,
+.gallery-subtitle,
+.subtitle,
+.page-intro p,
+.feature-copy p,
+.story-card figcaption,
+.media-card figcaption,
+.scrapbook-photo figcaption,
+.portrait-card figcaption,
+.polaroid-card figcaption,
+.love-message p,
+.letter-card p,
+.chat-assistant-identity strong,
+.chat-assistant-identity small,
+.chat-composer input,
+.chat-message-bubble {
+  color: var(--ink) !important;
+}
+
+.nav a::after,
+.cinematic-link::before {
+  background: linear-gradient(90deg, transparent, #fff, transparent) !important;
+}
+
+.nav-toggle,
+.button-primary,
+.button-secondary,
+.button,
+.chat-clear-button,
+.chat-suggestion,
+.chat-send-button,
+.lightbox-close {
+  border-color: rgba(255, 255, 255, 0.38) !important;
+  background: #171717 !important;
+  color: #fff !important;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.32) !important;
+}
+
+.button-primary,
+.button,
+.chat-send-button {
+  background: #f4f2ea !important;
+  color: #0b0b0b !important;
+  border-color: #f4f2ea !important;
+}
+
+.hero-overlay,
+body.transitioning::before,
+.loader,
+.lightbox {
+  background: rgba(6, 6, 6, 0.82) !important;
+}
+
+.hero-overlay {
+  background:
+    linear-gradient(180deg, rgba(0, 0, 0, 0.72), rgba(8, 8, 8, 0.48) 42%, rgba(0, 0, 0, 0.82)),
+    radial-gradient(circle at 72% 20%, rgba(255, 255, 255, 0.08), transparent 18%) !important;
+}
+
+.hero h1,
+.section-heading h2,
+.gallery-heading h2,
+.feature-copy h3,
+.page-intro h1,
+.storage-video-heading h2,
+.us-video-heading h2,
+.final-chat-heading h2 {
+  color: #f8f8f5 !important;
+  text-shadow: 0 10px 28px rgba(0, 0, 0, 0.62) !important;
+}
+
+.hero-stitch-image,
+.homepage-stitch-image,
+.homepage-stitch-heart,
+.floating-petals,
+.gallery-decoration,
+.final-chat-hearts,
+.rose-ring,
+.stitch-star,
+.scrapbook-star,
+.scrapbook-heart {
+  filter: grayscale(1) !important;
+  color: rgba(255, 255, 255, 0.42) !important;
+  text-shadow: none !important;
+}
+
+.media-card,
+.portrait-card,
+.story-card,
+.scrapbook-photo,
+.polaroid-card,
+.us-video-card,
+.storage-video-frame,
+.birthday-chat-panel,
+.love-message,
+.letter-card,
+.us-video-moments,
+.note-card {
+  background: #f3f0e6 !important;
+  border: 1px solid rgba(255, 255, 255, 0.34) !important;
+  box-shadow: 0 18px 38px rgba(0, 0, 0, 0.46), 0 0 0 5px rgba(255, 255, 255, 0.035) !important;
+  overflow: visible;
+  clip-path: polygon(1% 2%, 18% 0, 34% 1.5%, 52% 0.2%, 72% 1.4%, 99% 0.5%, 98.5% 21%, 100% 43%, 98.8% 62%, 99.5% 82%, 98% 99%, 76% 98.2%, 54% 100%, 35% 98.7%, 17% 99.5%, 0.8% 97.5%, 1.5% 78%, 0.2% 58%, 1.2% 35%);
+}
+
+.media-card,
+.story-card,
+.portrait-card,
+.polaroid-card,
+.us-video-card {
+  padding: 0.55rem 0.55rem 0.75rem;
+  cursor: pointer;
+  transform: rotate(var(--paper-rotation, 0deg));
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.media-card:nth-child(2n),
+.story-card:nth-child(3n),
+.portrait-card-two,
+.polaroid-card:nth-child(2n) {
+  --paper-rotation: 0.8deg;
+}
+
+.media-card:nth-child(3n),
+.story-card:nth-child(2n),
+.portrait-card-three,
+.polaroid-card:nth-child(3n) {
+  --paper-rotation: -0.7deg;
+}
+
+.media-card:hover,
+.story-card:hover,
+.portrait-card:hover,
+.polaroid-card:hover,
+.us-video-card:hover,
+.scrapbook-photo:hover {
+  transform: rotate(var(--paper-rotation, 0deg)) translateY(-5px);
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.54), 0 0 0 5px rgba(255, 255, 255, 0.05) !important;
+}
+
+.media-card img,
+.story-card img,
+.childhood-card img,
+.scrapbook-photo img,
+.polaroid-card img,
+.portrait-image,
+.us-video-card video,
+.storage-video-player,
+.lightbox img {
+  filter: none !important;
+  opacity: 1 !important;
+  border-radius: 10px;
+  background: #090909;
+}
+
+.scrapbook-photo {
+  background: #f5f2e8 !important;
+  border: 1px solid #dad7cf !important;
+  box-shadow: 0 20px 42px rgba(0, 0, 0, 0.5) !important;
+}
+
+.scrapbook-photo::before,
+.scrapbook-photo::after,
+.scrapbook-ribbon,
+.gallery-decoration,
+.floating-petals span,
+.final-chat-hearts span {
+  filter: grayscale(1) !important;
+  background: rgba(235, 233, 224, 0.72) !important;
+  color: rgba(50, 50, 50, 0.55) !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+.scrapbook-photo::before {
+  width: 0.75rem;
+  height: 2.6rem;
+  border-radius: 2px;
+  transform: rotate(-4deg);
+  opacity: 0.72;
+}
+
+.scrapbook-photo::after {
+  display: none;
+}
+
+.media-card figcaption,
+.portrait-card figcaption,
+.story-card figcaption,
+.scrapbook-photo figcaption,
+.polaroid-card figcaption {
+  color: #171717 !important;
+  background: transparent !important;
+  border: none !important;
+  backdrop-filter: none;
+  font-family: "Segoe Print", "Bradley Hand", Georgia, serif;
+}
+
+.portrait-card,
+.polaroid-card,
+.scrapbook-photo,
+.story-card,
+.media-card {
+  border-radius: 4px;
+}
+
+.portrait-card figcaption,
+.polaroid-card figcaption,
+.story-card figcaption,
+.scrapbook-photo figcaption {
+  position: relative;
+  left: auto;
+  right: auto;
+  bottom: auto;
+  margin-top: 0.15rem;
+  text-transform: none;
+  letter-spacing: 0.02em;
+}
+
+.portrait-image,
+.polaroid-card video,
+.us-video-card video,
+.storage-video-player {
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.storage-video-frame,
+.us-video-moments,
+.birthday-chat-panel,
+.love-message,
+.letter-card,
+.note-card {
+  background: #151515 !important;
+  color: #f7f7f5 !important;
+}
+
+.storage-status,
+.site-music-player,
+.chat-composer,
+.chat-transcript,
+.birthday-chat-topbar,
+.chat-assistant-avatar,
+.chat-message-avatar {
+  background: #111 !important;
+  border-color: rgba(255, 255, 255, 0.22) !important;
+  color: #fff !important;
+  box-shadow: none !important;
+}
+
+.storage-meter,
+.storage-meter-fill,
+.chat-typing-bubble,
+.chat-typing-bubble i {
+  background: #d7d7d7 !important;
+  border-color: #8b8b8b !important;
+  box-shadow: none !important;
+}
+
+.storage-meter-fill {
+  background: #eeeeea !important;
+}
+
+.chat-message-user .chat-message-bubble,
+.chat-message-assistant .chat-message-bubble,
+.chat-suggestion {
+  background: #1d1d1d !important;
+  color: #f7f7f5 !important;
+  border-color: rgba(255, 255, 255, 0.25) !important;
+}
+
+.chat-message-user .chat-message-bubble {
+  background: #ededE8 !important;
+  color: #111 !important;
+}
+
+.chat-error {
+  color: #f1f1f1 !important;
+}
+
+.chat-final-message,
+.love-message,
+.letter-card,
+.note-card {
+  background: #171717 !important;
+  border-color: rgba(255, 255, 255, 0.18) !important;
+  color: #f7f7f5 !important;
+  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.38) !important;
+  clip-path: polygon(0 1%, 19% 0, 38% 1.2%, 61% 0, 81% 1%, 100% 0.2%, 99% 22%, 100% 47%, 98.8% 68%, 99.7% 100%, 78% 99%, 56% 100%, 34% 98.7%, 13% 99.5%, 0 98%);
+}
+
+.gift-box,
+.gift-lid,
+.gift-box-body,
+.gift-ribbon,
+.gift-ribbon::before,
+.gift-body,
+.gift-box-wrap {
+  background: #e8e6de !important;
+  border-color: #c7c5bd !important;
+  color: #111 !important;
+  box-shadow: 0 18px 38px rgba(0, 0, 0, 0.42) !important;
+  filter: none !important;
+}
+
+.gift-ribbon,
+.gift-ribbon::before {
+  background: #191919 !important;
+}
+
+.confetti {
+  background: #e6e4dc !important;
+  opacity: 0.9;
+}
+
+.lightbox {
+  backdrop-filter: blur(10px) !important;
+}
+
+.lightbox img {
+  background: #0b0b0b;
+  border: 14px solid #f2efe4;
+  border-radius: 3px;
+  box-shadow: 0 26px 58px rgba(0, 0, 0, 0.66);
+  clip-path: polygon(1% 2%, 18% 0, 42% 1.5%, 67% 0.2%, 99% 1%, 98.5% 23%, 100% 48%, 98.7% 72%, 99.5% 98.5%, 76% 99.4%, 52% 98.2%, 28% 100%, 1% 98.2%);
+}
+
+.site-music-player {
+  background: #111 !important;
+  border-radius: 999px;
+}
+
+.site-music-button,
+.site-music-button:first-of-type,
+.site-music-button:hover {
+  background: #ededE8 !important;
+  color: #111 !important;
+  border-color: #ededE8 !important;
+}
+
+.site-music-eyebrow,
+.site-music-title,
+.storage-status-label,
+.storage-status-value,
+.storage-status-icon {
+  color: #f7f7f5 !important;
+}
+
+.stitch-background {
+  opacity: 0.48;
+  filter: grayscale(1) contrast(1.08) !important;
+}
+
+.stitch-video,
+.celebration-alien {
+  filter: grayscale(1) contrast(1.05) !important;
+}
+
+.loader-ring {
+  border-color: rgba(255, 255, 255, 0.18) !important;
+  border-top-color: #fff !important;
+}
+
+@media (max-width: 680px) {
+  .media-card,
+  .portrait-card,
+  .story-card,
+  .polaroid-card,
+  .us-video-card,
+  .scrapbook-photo {
+    clip-path: polygon(1% 2%, 22% 0.5%, 46% 1.5%, 72% 0.2%, 99% 1.2%, 98.5% 27%, 100% 55%, 98.7% 78%, 99.5% 98.5%, 74% 99.3%, 48% 98.2%, 24% 100%, 1% 98%);
+  }
+
+  .lightbox {
+    padding: 1rem;
+  }
+
+  .lightbox img {
+    max-width: 94vw;
+    max-height: 75vh;
+    border-width: 8px;
+  }
+}
+
+/* Shared scrapbook layout for standalone pages */
+.page-shell {
+  min-height: 100vh;
+}
+
+.container {
+  width: min(1120px, calc(100% - 32px));
+  margin-inline: auto;
+}
+
+.nav-wrap {
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+.page-main,
+.birthday-page {
+  min-height: 100vh;
+  padding: 8.5rem 0 6rem;
+}
+
+.page-intro {
+  max-width: 900px;
+  margin: 0 auto 3rem;
+  text-align: center;
+}
+
+.page-intro h1 {
+  margin: 0.6rem auto 0.8rem;
+  color: #f7f7f5;
+  font-size: clamp(2.4rem, 7vw, 5.2rem);
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.page-intro .subtitle {
+  max-width: 700px;
+  margin: 1rem auto 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+.polaroid-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.5rem, 4vw, 3rem);
+  max-width: 900px;
+  margin-inline: auto;
+  align-items: start;
+}
+
+.polaroid-card {
+  min-width: 0;
+  margin: 0;
+  padding: 0.65rem 0.65rem 0.9rem;
+  background: #f4f1e7 !important;
+  box-shadow: 0 20px 42px rgba(0, 0, 0, 0.48) !important;
+}
+
+.polaroid-card:nth-child(odd) {
+  --paper-rotation: -0.8deg;
+}
+
+.polaroid-card:nth-child(even) {
+  --paper-rotation: 0.9deg;
+  margin-top: 2rem;
+}
+
+.polaroid-card img,
+.polaroid-card video {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  border-radius: 4px;
+  background: #111;
+}
+
+.polaroid-card figcaption {
+  min-height: 2.5rem;
+  display: grid;
+  place-items: center;
+  color: #171717 !important;
+  text-align: center;
+  font-family: "Segoe Print", "Bradley Hand", Georgia, serif;
+}
+
+.page-actions {
+  margin-top: 3.5rem;
+  text-align: center;
+}
+
+.love-letter,
+.letter-section {
+  width: min(820px, 100%);
+  margin: 3.5rem auto 0;
+}
+
+.note-card,
+.letter-card {
+  margin: 0;
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  color: #f7f7f5;
+  line-height: 1.85;
+  background: #171717 !important;
+}
+
+.birthday-stage {
+  margin: 2rem auto 1.5rem;
+  text-align: center;
+}
+
+.gift-box-wrap,
+.gift-box {
+  display: inline-grid;
+  place-items: center;
+}
+
+.gift-box {
+  width: 190px;
+  height: 150px;
+  position: relative;
+  border: 1px solid #c9c7bd;
+  border-radius: 6px;
+  background: #efede4;
+  cursor: pointer;
+  clip-path: polygon(2% 1%, 19% 0, 42% 1.2%, 70% 0, 98% 1.5%, 99% 22%, 98% 48%, 100% 74%, 98% 99%, 71% 98.2%, 48% 100%, 22% 98.7%, 1% 99%);
+}
+
+.gift-box .gift-lid,
+.gift-box .gift-body,
+.gift-box .gift-ribbon {
+  position: absolute;
+  background: #efede4;
+}
+
+.gift-box .gift-lid {
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 42px;
+  border-bottom: 1px solid #c9c7bd;
+}
+
+.gift-box .gift-body {
+  inset: 42px 12px 12px;
+  background: #dcd9ce;
+}
+
+.gift-box .gift-ribbon {
+  width: 13px;
+  height: 100%;
+  background: #1b1b1b;
+}
+
+.gift-box .ribbon-left {
+  left: 42%;
+}
+
+.gift-box .ribbon-right {
+  left: 58%;
+  width: 13px;
+}
+
+.gift-box.open .gift-lid {
+  transform: rotate(-18deg) translate(-8px, -8px);
+  transform-origin: left bottom;
+}
+
+.reveal-letter {
+  display: block;
+  margin: 0 auto;
+}
+
+.birthday-letter.hidden,
+.hidden {
+  display: none;
+}
+
+.final-hero {
+  margin-top: 3rem;
+  text-align: center;
+}
+
+.celebration-alien {
+  width: min(280px, 70vw);
+  height: auto;
+  margin-inline: auto;
+}
+
+.couple-gallery,
+.now-gallery,
+.scrapbook-gallery {
+  margin-top: 2.5rem;
+}
+
+@media (max-width: 680px) {
+  .container {
+    width: min(100% - 24px, 460px);
+  }
+
+  .nav-wrap {
+    min-height: 64px;
+  }
+
+  .nav {
+    width: min(220px, calc(100vw - 32px));
+  }
+
+  .page-main,
+  .birthday-page {
+    padding-top: 7.5rem;
+  }
+
+  .page-intro {
+    margin-bottom: 2rem;
+  }
+
+  .polaroid-grid {
+    grid-template-columns: 1fr;
+    gap: 1.8rem;
+  }
+
+  .polaroid-card:nth-child(even) {
+    margin-top: 0;
+  }
+
+  .polaroid-card {
+    width: min(100%, 420px);
+    justify-self: center;
+  }
+}

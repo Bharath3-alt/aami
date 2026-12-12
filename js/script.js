@@ -92,7 +92,7 @@
     giftBox.addEventListener("click", () => {
       giftBox.classList.toggle("open");
       if (confettiLayer) {
-        const colors = ["#ff6ea8", "#ffd76b", "#7fe7ff", "#d5a5ff", "#8be5b3"];
+        const colors = ["#f5f5f0", "#d7d7d2", "#9b9b96", "#1a1a1a"];
         for (let i = 0; i < 30; i += 1) {
           const piece = document.createElement("span");
           piece.className = "confetti";
@@ -111,7 +111,7 @@
       revealLetterButton.hidden = true;
       birthdayLetter.hidden = false;
       if (confettiLayer) {
-        const colors = ["#ffd8a8", "#ff8db8", "#7ee7e8", "#d6b4ff", "#ffad66"];
+        const colors = ["#f5f5f0", "#d7d7d2", "#9b9b96", "#1a1a1a"];
         for (let i = 0; i < 42; i += 1) {
           const piece = document.createElement("span");
           piece.className = "confetti";
