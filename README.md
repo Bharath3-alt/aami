@@ -108,9 +108,6 @@ Place a valid video file in `media/childhood/`.
 - Update the `source` path and the `poster` image on `childhood.html`.
 - The childhood video is already included at `media/childhood/IMG_3162.mp4`.
 
-### Storage video on the homepage
-The homepage storage section uses `media/videos/WhatsApp Video 2026-11-24 at 9.21.32 PM.mp4` and includes playback controls.
-
 ## How to edit the messages
 
 ### Love note on the us page
