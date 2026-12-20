@@ -357,6 +357,7 @@
   const chatClearButton = document.getElementById("chat-clear");
   const chatRevealButton = document.getElementById("chat-reveal-button");
   const chatFinalMessage = document.getElementById("chat-final-message");
+  const chatFinalPhoto = document.getElementById("chat-final-photo");
 
   if (
     chatForm &&
@@ -533,6 +534,9 @@
       }
       chatFinalMessage.textContent = message;
       chatFinalMessage.hidden = false;
+      if (chatFinalPhoto) {
+        chatFinalPhoto.hidden = false;
+      }
       chatRevealButton.hidden = true;
       chatFinalMessage.scrollIntoView({ behavior: "smooth", block: "center" });
     });
