@@ -2036,6 +2036,16 @@ body.transitioning::before {
   text-align: center;
 }
 
+.chat-final-photo {
+  width: min(100%, 520px);
+  margin: 1.5rem auto 0;
+  --photo-rotation: -1deg;
+}
+
+.chat-final-photo img {
+  filter: none !important;
+}
+
 .chat-reveal-button {
   width: auto;
   min-width: min(100%, 260px);
