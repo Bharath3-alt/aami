@@ -180,7 +180,7 @@
       if (siteMusicStatus) {
         siteMusicStatus.textContent =
           error.name === "NotAllowedError"
-            ? "Your browser blocked autoplay. Tap Play to start the music."
+            ? "Playback was blocked. Tap Play to start the music."
             : "Playback could not start. Tap Play to try again.";
         siteMusicStatus.classList.add("is-visible");
       }
@@ -241,7 +241,7 @@
       const mediaError = siteMusic.error;
       const errorMessage = mediaError ? `Media error ${mediaError.code}.` : "Unknown media error.";
       if (siteMusicStatus) {
-        siteMusicStatus.textContent = "Music file could not be loaded. Check media/music/until-i-found-you.mp3.";
+        siteMusicStatus.textContent = "Music file could not be loaded. Check media/music/the-feeling-from-1m50-to-end.mp3.";
         siteMusicStatus.classList.add("is-visible");
       }
       console.error(`The background music file could not be loaded. ${errorMessage}`, mediaError);
@@ -267,19 +267,16 @@
       });
     }
 
-    const restoreAndPlay = () => {
+    const restoreMusicState = () => {
       setSavedPosition();
       syncPlayControl();
       syncMuteControl();
-      if (readLocalPreference(preferenceKeys.paused) !== "true") {
-        startPlayback();
-      }
     };
 
     if (siteMusic.readyState >= 1) {
-      restoreAndPlay();
+      restoreMusicState();
     } else {
-      siteMusic.addEventListener("loadedmetadata", restoreAndPlay, { once: true });
+      siteMusic.addEventListener("loadedmetadata", restoreMusicState, { once: true });
     }
     syncMuteControl();
     syncPlayControl();
@@ -357,7 +354,6 @@
   const chatClearButton = document.getElementById("chat-clear");
   const chatRevealButton = document.getElementById("chat-reveal-button");
   const chatFinalMessage = document.getElementById("chat-final-message");
-  const chatFinalPhoto = document.getElementById("chat-final-photo");
 
   if (
     chatForm &&
@@ -534,9 +530,6 @@
       }
       chatFinalMessage.textContent = message;
       chatFinalMessage.hidden = false;
-      if (chatFinalPhoto) {
-        chatFinalPhoto.hidden = false;
-      }
       chatRevealButton.hidden = true;
       chatFinalMessage.scrollIntoView({ behavior: "smooth", block: "center" });
     });

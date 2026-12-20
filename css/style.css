@@ -2043,10 +2043,6 @@ body.transitioning::before {
   --photo-rotation: -1deg;
 }
 
-.chat-final-photo[hidden] {
-  display: none;
-}
-
 .chat-final-photo img {
   filter: none !important;
 }

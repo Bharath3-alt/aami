@@ -133,7 +133,7 @@ Update the text inside the letter card in `birthday.html`.
 
 ## Sitewide background music
 
-Place the MP3 at `media/music/until-i-found-you.mp3`. The floating player attempts to start it on every page and remembers mute and position preferences while navigating in the same tab. Some browsers block sound autoplay until the visitor interacts with the page or allows autoplay for the site.
+The floating player uses `media/music/the-feeling-from-1m50-to-end.mp3` and starts only when the visitor presses Play. It remembers mute and playback position preferences while navigating in the same tab.
 
 ## Local preview instructions
 
